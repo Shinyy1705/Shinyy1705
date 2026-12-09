@@ -19,9 +19,8 @@ After completing the **CS50P: Introduction to Programming with Python** (and ear
 
 I'm currently working on:
 
-- 📊 **Valorant Tracker Website** – A platform to track performance and stats  
-- 🤖 **VAL_RPC Bot** – A Discord Rich Presence integration for Valorant  
-> 🎯 We plan to **merge** these projects into a full-featured **desktop app** in the future!
+- 📊 **warframepricer** – A warframe plat/cred/time efficiency calculator & market price finder
+- 🤖 **shinyy.dev** – My web-based coaching dashboard
 
 ---
 
