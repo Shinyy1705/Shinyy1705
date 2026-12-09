@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Marcel/Shinyy!
 
-I'm a 24-year-old from Germany and currently working as a **Valorant e-Sports Coach**, specializing in **1:1 coaching sessions**. When I'm not helping players reach their full potential in-game, I'm diving deep into the world of **programming** – something I've grown passionate about over the past 10 months.
+I'm a 24-year-old from Germany and currently working as a **Valorant e-Sports Coach**, specializing in **1:1 coaching sessions**. When I'm not helping players reach their full potential in-game, I'm diving deep into the world of **programming** – something I've grown passionate about over the year.
 
 ---
 
